@@ -1,0 +1,7 @@
+line-length = 120
+target-version = "py312"
+src = ["src", "tests", "docs", "data"]
+extend-exclude = ["*.ipynb"]
+
+[lint]
+select = ["E", "F", "W", "B", "I", "UP"]

@@ -1,0 +1,7 @@
+# Optional: `pip install pre-commit && pre-commit install` runs the Python lint
+# (ruff, settings in ruff.toml) before every commit.
+repos:
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.17.8
+    hooks:
+      - id: ruff

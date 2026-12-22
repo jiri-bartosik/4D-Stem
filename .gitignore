@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Measured scans: gigabytes each, kept locally (see data/README.md)
+data/*
+!data/README.md
+!data/make_sample.py
+!data/crop_scan.py
+!data/sample/
+
+# Generated outputs
+results/
+
+# Local notes and originals
+local/
+
+# IDEs and OS files
+.idea/
+.vscode/
+*.swp
+.DS_Store

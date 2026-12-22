@@ -1,0 +1,8 @@
+# Tests, linting and notebooks, on top of requirements.txt
+-r requirements.txt
+-e .
+pytest~=9.2.0
+pytest-xdist~=3.8
+ruff==0.17.8
+jupyterlab~=4.4
+nbconvert~=7.16

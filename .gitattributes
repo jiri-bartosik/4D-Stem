@@ -1,0 +1,4 @@
+*.mrc binary
+*.npz binary
+*.png binary
+*.ipynb linguist-documentation

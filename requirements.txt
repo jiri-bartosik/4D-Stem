@@ -1,0 +1,6 @@
+numpy~=2.5
+scipy~=1.18
+opencv-python-headless~=5.0
+matplotlib~=3.11
+mrcfile~=1.5
+tifffile>=2026.7
